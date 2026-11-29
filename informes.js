@@ -1,5 +1,19 @@
 window.INFORMES = [
   {
+    "fecha": "2026-11-29",
+    "titulo": "Informe diario del BOE — domingo 29 de noviembre de 2026 · BOE n.º no verificado | Melilla",
+    "resumen": {
+      "melilla": null,
+      "politicaTerritorial": null,
+      "otros": null,
+      "total": null,
+      "destacados": "La sede oficial identifica como última edición el BOE n.º 296 de 28/11/2026.",
+      "alerta": "Ninguna nueva alerta acreditada.",
+      "nota": "No se ha verificado edición del 29/11: fallan los tres sumarios por fecha y la API; el último BOE oficial accesible es del 28/11. No se descarta publicación extraordinaria. Descarga GitHub 28 y 29 no localizada; revisión histórica parcial pendiente."
+    },
+    "texto": "[Consultar sede oficial del BOE](https://www.boe.es/diario_boe/)\n\n## A. Publicaciones relativas a Melilla\nSin datos nuevos verificados.\n\n## B. Ministerio de Política Territorial y Memoria Democrática\nSin datos nuevos verificados.\n\n## C. Otras publicaciones de interés para la Delegación\nSin datos nuevos verificados. Se conserva el informe parcial del 28/11 con 17 referencias seleccionadas."
+  },
+  {
     "fecha": "2026-11-28",
     "titulo": "Informe diario del BOE — sábado 28 de noviembre de 2026 · BOE n.º 296 | Melilla",
     "resumen": {
