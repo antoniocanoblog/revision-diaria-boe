@@ -7,8 +7,8 @@ on:
       - 'scripts/descargar_boe.py'
   schedule:
     # UTC; se filtra la ventana peninsular para ambos horarios estacionales.
-    - cron: '40,45,50,55 5,6 * * *'
-    - cron: '0 6,7 * * *'
+    - cron: '40,45,50,55 5,6 * * 1-6'
+    - cron: '0 6,7 * * 1-6'
   workflow_dispatch:
     inputs:
       fecha:
@@ -51,7 +51,7 @@ jobs:
                           all(pathlib.Path(f).is_file() for f in meta["indices"]))
           except (OSError, ValueError, TypeError):
               pass
-          proceed = not scheduled or (inside and not complete)
+          proceed = datetime.date.fromisoformat(date).weekday() < 6 and (not scheduled or (inside and not complete))
           print(f"Hora local: {now.isoformat()}; edición: {date}; completa: {complete}; descargar: {proceed}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write("proceder=" + str(proceed).lower() + "\n")
