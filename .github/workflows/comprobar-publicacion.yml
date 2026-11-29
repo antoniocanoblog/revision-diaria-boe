@@ -1,8 +1,8 @@
 name: Comprobar publicación del informe BOE
 on:
   schedule:
-    - cron: '*/5 6,7 * * *'
-    - cron: '0 8 * * *'
+    - cron: '*/5 6,7 * * 1-6'
+    - cron: '0 8 * * 1-6'
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,6 +25,9 @@ jobs:
           import datetime, json, os, pathlib, re, time, urllib.request, urllib.error
           from zoneinfo import ZoneInfo
           now = datetime.datetime.now(ZoneInfo("Europe/Madrid"))
+          if now.weekday() == 6:
+              print("Domingo: sin comprobación programada.")
+              raise SystemExit(0)
           minute = now.hour * 60 + now.minute
           if os.environ["EVENTO"] == "schedule" and not 480 <= minute <= 540:
               print("Fuera del horario de comprobación (08:00–09:00).")
