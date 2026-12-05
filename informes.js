@@ -1,5 +1,19 @@
 window.INFORMES = [
   {
+    "fecha": "2026-12-05",
+    "titulo": "Informe diario del BOE — sábado 5 de diciembre de 2026 · BOE n.º 302 | Melilla",
+    "resumen": {
+      "melilla": 2,
+      "politicaTerritorial": 0,
+      "otros": 1,
+      "total": 3,
+      "destacados": "Programa Tardes con Plan; pruebas de Bachillerato para mayores de veinte años; audiencia sobre cargos eléctricos de 2027.",
+      "alerta": "Inscripción de Bachillerato desde el 6 de diciembre a las 09:00 hasta el 11 de enero a las 15:00. Tardes con Plan: dos meses desde el día siguiente a la publicación.",
+      "nota": "Revisión parcial: tres sumarios HTML recuperados por ruta alternativa; API y PDF general inaccesibles, estado.json no localizado. Lectura de candidatos y suplementos no exhaustiva; recuperación histórica pendiente."
+    },
+    "texto": "## A) Melilla\n\n### 1. Orden SND/1339/2026, de 25 de noviembre, programa Tardes con Plan\nSanidad · III\n\n**Contenido:** Convocatoria de ocio educativo saludable para menores vulnerables. Presupuesto nacional 53.894.499 euros; ayuda FSE+ 37.531.752 euros. Melilla pertenece a la categoría con cofinanciación del 85 %. Ejecución hasta el 30 de septiembre de 2029. Solicitudes: dos meses desde el día siguiente a la publicación.\n\n**Repercusión:** Coordinación entre Ciudad Autónoma y Administración educativa estatal para uso de centros. Informe territorial preceptivo y no vinculante en diez días hábiles cuando se remitan solicitudes admitidas. No implica concesión automática a Melilla. Entrada en vigor: 6 de diciembre.\n\n[BOE-A-2026-25626](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25626)\n\n### 2. Resolución de 25 de noviembre de 2026, convocatoria de prueba de Bachiller para mayores de veinte años en 2027\nEducación · Secretaría de Estado · III\n\n**Contenido:** Pruebas los días 17 y 18 de marzo de 2027. Inscripción desde el 6 de diciembre a las 09:00 hasta el 11 de enero de 2027 a las 15:00.\n\n**Repercusión:** La Dirección Provincial de Educación de Melilla verifica solicitudes, determina sedes y nombra tribunales.\n\n[BOE-A-2026-25613](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25613)\n\n## B) Ministerio de Política Territorial y Memoria Democrática\n\nSin referencias institucionales identificadas. Las dos notificaciones sancionadoras de Extranjería de Oviedo y Valladolid se excluyen.\n\n## C) Otras publicaciones de interés para la Delegación\n\n### 3. Audiencia sobre propuesta de orden de cargos del sistema eléctrico y costes regulados para 2027\nTransición Ecológica · Subdirección General de Energía Eléctrica · V.B\n\n**Contenido:** Apertura del trámite de audiencia sobre la propuesta de regulación de cargos y costes eléctricos para 2027, confirmada en sumario. Texto individual y plazo pendientes de verificación.\n\n**Repercusión:** Interés para Industria y Energía por el seguimiento de costes regulados; no constituye aprobación definitiva ni acredita efectos económicos concretos para Melilla.\n\n[BOE-B-2026-40257](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40257)"
+  },
+  {
     "fecha": "2026-12-04",
     "titulo": "Informe diario del BOE — viernes 4 de diciembre de 2026 · BOE n.º 301 | Melilla",
     "resumen": {
