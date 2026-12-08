@@ -1,5 +1,19 @@
 window.INFORMES = [
   {
+    "fecha": "2026-12-08",
+    "titulo": "Informe diario del BOE — martes 8 de diciembre de 2026 · BOE n.º 304 | Melilla",
+    "resumen": {
+      "melilla": 0,
+      "politicaTerritorial": 0,
+      "otros": 1,
+      "total": 1,
+      "destacados": "STC 74/2026: servicios mínimos en huelgas de asistencia en tierra del transporte aéreo.",
+      "alerta": "No se acredita alerta operativa urgente; cobertura parcial.",
+      "nota": "Edición y número acreditados por documento individual oficial. Fallo de acceso a los tres sumarios HTML con y sin www, API y PDF general. El calendario todavía muestra el día 7. Estado de descarga del día 8 no localizado (404). Recuentos de hallazgos, no exhaustivos. TEU y TEJU no recuperados. Pendiente completar revisión de hoy y ediciones anteriores parciales."
+    },
+    "texto": "## A) Melilla\n\nNo se han identificado referencias directas verificadas; cobertura insuficiente para concluir su ausencia.\n\n## B) Ministerio de Política Territorial y Memoria Democrática\n\nNo se han identificado referencias verificadas; revisión pendiente.\n\n## C) Otras publicaciones de interés para la Delegación\n\n### 1. Pleno. Sentencia 74/2026, de 3 de noviembre de 2026. Recurso de amparo 1894-2025. Promovido por la Unión Sindical Obrera respecto de la sentencia de la Sección Cuarta de la Sala de lo Contencioso-Administrativo del Tribunal Supremo que confirmó en casación la legalidad de la resolución de la Secretaría de Estado de Transportes, Movilidad y Agenda Urbana en la que se fijaron los servicios mínimos esenciales de prestación obligatoria en el marco de una huelga del personal de servicios de asistencia en tierra de dos compañías aéreas. Vulneración del derecho de huelga: resolución administrativa carente de la concreción necesaria de los criterios aplicables para la determinación del personal encargado de cubrir los servicios mínimos (STC 62/2026). Voto particular.\n\nTribunal Constitucional · Sección TC · ECLI:ES:TC:2026:74.\n\n**Contenido:** estima el amparo, anula la resolución de servicios mínimos de 27/10/2022 y la STS 121/2025, quedando firme la sentencia de instancia de la Audiencia Nacional. La autoridad debe concretar suficientemente los criterios de determinación del personal que cubrirá los servicios mínimos.\n\n**Repercusión:** interés jurídico para la coordinación estatal de servicios esenciales y la conectividad aérea de Melilla. No establece nuevos servicios mínimos locales ni atribuye competencias nuevas a la Delegación.\n\n[BOE-A-2026-25832](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25832)"
+  },
+  {
     "fecha": "2026-12-07",
     "titulo": "Informe diario del BOE — lunes 7 de diciembre de 2026 · BOE n.º 303 | Melilla",
     "resumen": {
