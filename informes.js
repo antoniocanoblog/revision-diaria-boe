@@ -1,4 +1,18 @@
 window.INFORMES = [
+{
+  "fecha": "2026-12-10",
+  "titulo": "Informe diario del BOE — jueves 10 de diciembre de 2026 | Melilla",
+  "resumen": {
+    "melilla": null,
+    "politicaTerritorial": null,
+    "otros": null,
+    "total": null,
+    "destacados": "Contenido de la edición pendiente de verificación.",
+    "alerta": "No ha sido posible comprobar novedades ni la reforma de las Delegaciones y Subdelegaciones del Gobierno.",
+    "nota": "Revisión incompleta. Los tres sumarios oficiales no han sido accesibles en la comprobación de respaldo. Archivo estado.json de la descarga automatizada: error 404. Número de diario y recuentos no determinados. No equivale a ausencia de publicaciones."
+  },
+  "texto": "## A) Melilla\n\nPendiente de revisión documental.\n\n## B) Ministerio de Política Territorial y Memoria Democrática\n\nPendiente de comprobación, incluida la reforma de las Delegaciones y Subdelegaciones del Gobierno.\n\n## C) Otras publicaciones de interés para la Delegación\n\nPendiente de revisión documental.\n\n[Sumario ordinario](https://www.boe.es/boe/dias/2026/12/10/)\n\n[TEU](https://www.boe.es/boe_n/dias/2026/12/10/index.php?l=N)\n\n[TEJU](https://www.boe.es/boe_j/dias/2026/12/10/index.php?l=J)"
+},
   {
     "fecha": "2026-12-09",
     "titulo": "Informe diario del BOE — miércoles 9 de diciembre de 2026 · BOE n.º 305 | Melilla",
