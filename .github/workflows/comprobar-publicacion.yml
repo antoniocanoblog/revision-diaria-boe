@@ -1,5 +1,10 @@
 name: Comprobar publicación del informe BOE
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'informes.js'
+      - '.github/workflows/comprobar-publicacion.yml'
   schedule:
     - cron: '*/5 6,7 * * 1-6'
     - cron: '0 8 * * 1-6'
@@ -50,10 +55,6 @@ jobs:
           direct="https://raw.githubusercontent.com/antoniocanoblog/revision-diaria-boe/main/informes.js"
           try:
               html=get(base)
-              if direct in html and "refreshReports" in html:
-                  if parse(get(direct)) == expected:
-                      print("Informe de hoy accesible desde el origen directo de la página. No se solicita otro despliegue.")
-                      raise SystemExit(0)
               if parse(get(base+"informes.js")) == expected:
                   print("Copia publicada del informe de hoy coincide. No se solicita otro despliegue.")
                   raise SystemExit(0)
