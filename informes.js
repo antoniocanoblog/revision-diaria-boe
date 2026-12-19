@@ -1,5 +1,19 @@
 window.INFORMES = [
   {
+    "fecha": "2026-12-19",
+    "titulo": "Informe diario del BOE — sábado 19 de diciembre de 2026 · BOE n.º 314 | Melilla",
+    "resumen": {
+      "melilla": 0,
+      "politicaTerritorial": 1,
+      "otros": 1,
+      "total": 2,
+      "destacados": "Prórroga del convenio de servicios digitales de extranjería y Plan de Contratación Pública Ecológica 2026-2033.",
+      "alerta": "Convenio de extranjería prorrogado hasta el 30 de enero de 2027.",
+      "nota": "Revisión parcial. Tres sumarios recuperados mediante Último BOE y enlaces internos; búsqueda de Melilla sin coincidencias. API inaccesible y archivo de control 404. No se han revisado íntegramente todos los anexos y suplementos. Sin nuevas referencias específicas de Melilla acreditadas."
+    },
+    "texto": "## A) Melilla\n\nNo se han identificado referencias específicas de interés institucional en la revisión parcial.\n\n## B) Ministerio de Política Territorial y Memoria Democrática\n\n### 1. Adenda de modificación y prórroga del convenio de servicios digitales y teléfono 060 en extranjería\n\nPresidencia, Justicia y Relaciones con las Cortes · III. Participa la Secretaría de Estado de Política Territorial.\n\n**Contenido:** Prórroga hasta el 30 de enero de 2027 y modificación de las condiciones económicas del convenio. Desde el 8 de noviembre no se generan nuevos consumos del anexo II relativos a llamadas y SMS.\n\n**Repercusión:** Interés directo para la coordinación de los servicios de extranjería de las Delegaciones del Gobierno. No supone por sí misma una modificación de su estructura orgánica.\n\n[BOE-A-2026-26630](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26630)\n\n## C) Otras publicaciones de interés para la Delegación\n\n### 2. Orden PJC/1371/2026, de 14 de diciembre, por la que se publica el Acuerdo del Consejo de Ministros de 10 de noviembre de 2026, por el que se aprueba el Plan de Contratación Pública Ecológica de la Administración General del Estado, sus Organismos Públicos y la Administración de la Seguridad Social 2026-2033.\n\nPresidencia, Justicia y Relaciones con las Cortes · III.\n\n**Contenido:** Plan con cuatro objetivos estratégicos, seis líneas de actuación y veintidós medidas para integrar criterios ambientales en la contratación pública.\n\n**Repercusión:** Marco de referencia para la preparación de contratos y verificación de cláusulas ambientales por los órganos de contratación estatales, incluidos los servicios en Melilla. No implica automáticamente obligaciones nuevas para la Ciudad Autónoma.\n\n[BOE-A-2026-26631](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26631)"
+  },
+  {
     "fecha": "2026-12-18",
     "titulo": "Informe diario del BOE — viernes 18 de diciembre de 2026 · BOE n.º 313 | Melilla",
     "resumen": {
