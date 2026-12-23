@@ -1,5 +1,19 @@
 window.INFORMES = [
   {
+    "fecha": "2026-12-23",
+    "titulo": "Informe diario del BOE — miércoles 23 de diciembre de 2026 · BOE n.º 317 | Melilla",
+    "resumen": {
+      "melilla": 3,
+      "politicaTerritorial": 1,
+      "otros": 1,
+      "total": 5,
+      "destacados": "Tres anuncios de suministro militar del mismo expediente; declaración de memoria democrática; seguridad general de productos.",
+      "alerta": "No se han verificado plazos ni entrada en vigor.",
+      "nota": "Revisión parcial del sumario ordinario recuperado por búsqueda oficial. API, TEU, TEJU y textos íntegros inaccesibles; descarga automática 404. Recuentos no exhaustivos."
+    },
+    "texto": "## A) Melilla\n\n### 1. Formalización de suministro de herramientas para la ULOG 24\nDefensa · V.A\n\n**Contenido:** Anuncio del expediente 2026/ETSAE0287/00001353E. Texto íntegro pendiente; no se acredita que sean contratos distintos.\n\n**Repercusión:** Seguimiento de contratación militar en Melilla, sin atribución de recursos a Protección Civil.\n\n[BOE-B-2026-42083](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42083)\n\n### 2. Formalización de suministro de herramientas para la ULOG 24\nDefensa · V.A\n\n**Contenido:** Anuncio del expediente 2026/ETSAE0287/00001353E. Texto íntegro pendiente; no se acredita que sean contratos distintos.\n\n**Repercusión:** Seguimiento de contratación militar en Melilla, sin atribución de recursos a Protección Civil.\n\n[BOE-B-2026-42084](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42084)\n\n### 3. Formalización de suministro de herramientas para la ULOG 24\nDefensa · V.A\n\n**Contenido:** Anuncio del expediente 2026/ETSAE0287/00001353E. Texto íntegro pendiente; no se acredita que sean contratos distintos.\n\n**Repercusión:** Seguimiento de contratación militar en Melilla, sin atribución de recursos a Protección Civil.\n\n[BOE-B-2026-42085](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42085)\n\n## B) Ministerio de Política Territorial y Memoria Democrática\n\n### 4. Resolución de 15 de diciembre de 2026, de la Secretaría de Estado de Memoria Democrática, por la que se declara Lugar de Memoria Democrática la «Antigua Prisión Provincial de Cáceres».\nSección III\n\n**Contenido:** Declaración identificada en sumario.\n\n**Repercusión:** Seguimiento de la política ministerial de memoria democrática, sin incidencia directa acreditada en Melilla.\n\n[BOE-A-2026-27029](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27029)\n\n## C) Otras publicaciones de interés para la Delegación\n\n### 5. Real Decreto 1111/2026, de 22 de diciembre, relativo a la seguridad general de los productos.\nDerechos Sociales, Consumo y Agenda 2030 · I\n\n**Contenido:** Regulación de seguridad general de productos identificada en sumario.\n\n**Repercusión:** Interés para coordinación de autoridades de vigilancia de mercado y consumo; competencias concretas y vigencia pendientes de verificar.\n\n[BOE-A-2026-26919](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26919)"
+  },
+  {
     "fecha": "2026-12-22",
     "titulo": "Informe diario del BOE — martes 22 de diciembre de 2026 · BOE n.º 316 | Melilla",
     "resumen": {
