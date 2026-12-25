@@ -1,5 +1,19 @@
 window.INFORMES = [
   {
+    "fecha": "2026-12-25",
+    "titulo": "Informe diario del BOE — viernes 25 de diciembre de 2026 · BOE n.º 319 | Melilla",
+    "resumen": {
+      "melilla": 0,
+      "politicaTerritorial": 0,
+      "otros": 1,
+      "total": 1,
+      "destacados": "Convocatoria de 1.170 plazas del Cuerpo de Gestión de la Administración de la Seguridad Social.",
+      "alerta": "Solicitudes: veinte días hábiles desde el día siguiente a la publicación. Discordancias en el desglose por ofertas de empleo del apartado 2.3.",
+      "nota": "Sumario ordinario HTML y PDF recuperados; TEU y TEJU recuperados y consultados por búsqueda textual de Melilla. API inaccesible y descarga automática 404. Revisión parcial de textos y anexos; recuentos no exhaustivos. Pendientes históricos no completados."
+    },
+    "texto": "## A) Melilla\n\nNo se han identificado referencias de incidencia directa en los resultados examinados.\n\n## B) Ministerio de Política Territorial y Memoria Democrática\n\nNo figura el departamento en el sumario ordinario. No se identifica el real decreto de estructura de las Delegaciones y Subdelegaciones del Gobierno en esta edición.\n\n## C) Otras publicaciones de interés para la Delegación\n\n### 1. Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo de Gestión de la Administración de la Seguridad Social.\n\nMinisterio de Inclusión, Seguridad Social y Migraciones · II.B.\n\n**Contenido:** 530 plazas de acceso libre (463 generales y 67 de discapacidad) y 640 de promoción interna (589 generales y 51 de discapacidad), según los apartados 2.1 y 2.2. El desglose por ofertas del apartado 2.3 presenta discordancias. Plazo de solicitudes: veinte días hábiles desde el día siguiente a la publicación.\n\n**Repercusión:** Interés para la promoción y cobertura de recursos humanos de los servicios de Seguridad Social en Melilla, sin acreditarse destinos locales.\n\n[BOE-A-2026-27159](https://www.boe.es/boe/dias/2026/12/25/pdfs/BOE-A-2026-27159.pdf)"
+  },
+  {
     "fecha": "2026-12-24",
     "titulo": "Informe diario del BOE — jueves 24 de diciembre de 2026 · BOE n.º 318 | Melilla",
     "resumen": {
