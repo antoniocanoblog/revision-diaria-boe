@@ -1,5 +1,19 @@
 window.INFORMES = [
   {
+    "fecha": "2026-12-26",
+    "titulo": "Informe diario del BOE — sábado 26 de diciembre de 2026 · BOE n.º 320 | Melilla",
+    "resumen": {
+      "melilla": 0,
+      "politicaTerritorial": 0,
+      "otros": 3,
+      "total": 3,
+      "destacados": "Pruebas de habilitación de seguridad privada 2027; impugnación de normativa de centros educativos y FP; provisión de la Subdirección General de Gestión Financiera del SEPE.",
+      "alerta": "Inscripción seguridad privada: 4–18 enero, 1–14 abril y 1–14 septiembre de 2027. Emplazamiento educativo: nueve días desde el siguiente a la publicación.",
+      "nota": "Revisión parcial: BOE HTML y PDF de sumario de 11 páginas recuperados; TEU y TEJU recuperados por enlaces internos y examinados mediante índices y búsqueda textual, sin revisión íntegra de edictos. API inaccesible; recolector 404 para 25 y 26 de diciembre. Pendientes históricos y anexos no agotados. Recuentos no exhaustivos."
+    },
+    "texto": "## A) Melilla\n\nNo se han identificado referencias de incidencia directa acreditada. Se excluye BOE-A-2026-27304: litigio sobre ayudas sociales de AICA, sin vínculo local acreditado; la mención a Melilla forma parte del nombre del tribunal.\n\n## B) Ministerio de Política Territorial y Memoria Democrática\n\nEl departamento no figura en el sumario ordinario. No se identifica en esta edición el real decreto de estructura de las Delegaciones y Subdelegaciones del Gobierno.\n\n## C) Otras publicaciones de interés para la Delegación\n\n### 1. Resolución de 21 de diciembre de 2026, de la Secretaría de Estado de Seguridad, por la que se aprueban las bases de las convocatorias de pruebas de selección para vigilante de seguridad y su especialidad de vigilante de explosivos y escolta privado, para el año 2027.\n\nInterior · III.\n\n**Contenido:** Tres convocatorias nacionales de habilitación. Inscripciones del 4 al 18 de enero, del 1 al 14 de abril y del 1 al 14 de septiembre de 2027.\n\n**Repercusión:** Interés para la Policía Nacional en materia de seguridad privada y para la información a aspirantes de Melilla. No se acredita sede de examen en la ciudad.\n\n[BOE-A-2026-27301](https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27301.pdf)\n\n### 2. Resolución de 16 de diciembre de 2026, de la Secretaría General Técnica, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 1/2449/2026, interpuesto ante el Tribunal Supremo, Sala Tercera de lo Contencioso-Administrativo, Sección Cuarta.\n\nEducación, Formación Profesional y Deportes · III.\n\n**Contenido:** Impugnación por la Federación Nacional de Centros de Educación Infantil del RD 1052/2026, que modifica requisitos mínimos de centros docentes y ordenación de FP. Emplazamiento de nueve días desde el siguiente a la publicación.\n\n**Repercusión:** Interés para la Dirección Provincial de Educación de Melilla por tratarse de normativa general aplicable a su ámbito de gestión. No implica suspensión ni anulación de la norma.\n\n[BOE-A-2026-27302](https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27302.pdf)\n\n### 3. Orden TES/1386/2026, de 16 de diciembre, por la que se resuelve la convocatoria de libre designación, efectuada por Orden TES/1238/2026, de 6 de noviembre.\n\nTrabajo y Economía Social · II.A.\n\n**Contenido:** Provisión del puesto de Subdirector General de Gestión Financiera del SEPE, nivel 30, en Madrid.\n\n**Repercusión:** Interés organizativo para el seguimiento de la dirección central del SEPE y su gestión financiera; no modifica la estructura ni los recursos de la Dirección Provincial de Melilla.\n\n[BOE-A-2026-27238](https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27238.pdf)"
+  },
+  {
     "fecha": "2026-12-25",
     "titulo": "Informe diario del BOE — viernes 25 de diciembre de 2026 · BOE n.º 319 | Melilla",
     "resumen": {
